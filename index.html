@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fresh Fruits - Premium quality fresh fruits for wholesale and export.">
+  <title>Fresh Fruits | Premium Fruit Exporters</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">🍃 Fresh<span>Fruits</span></a>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <button class="admin-nav" id="adminOpen">Admin</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">🌱 FRESHNESS YOU CAN TRUST</span>
+    <h1>Nature's Best<br><span>Fresh Fruits</span></h1>
+    <p>
+      Premium quality fruits, carefully selected and packed
+      for domestic and international markets.
+    </p>
+    <div class="hero-buttons">
+      <a href="#products" class="btn">Explore Fruits</a>
+      <a href="https://wa.me/919390944513" class="btn btn-light" target="_blank">Contact Us</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>100%</strong><small>Fresh Selection</small></div>
+      <div><strong>Quality</strong><small>Focused Supply</small></div>
+      <div><strong>Export</strong><small>Ready Service</small></div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=900" alt="Assorted fresh fruits">
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="section-image">
+    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900" alt="Fresh produce market">
+  </div>
+  <div>
+    <span class="tag">ABOUT OUR BUSINESS</span>
+    <h2>Bringing Nature's Freshness to the World</h2>
+    <p>
+      Fresh Fruits is a fruit export business focused on supplying
+      carefully selected fruits to customers and business partners.
+      We value freshness, quality, careful handling and reliable service.
+    </p>
+    <ul class="check-list">
+      <li>✓ Carefully selected fruits</li>
+      <li>✓ Quality-focused packaging</li>
+      <li>✓ Wholesale and export enquiries</li>
+      <li>✓ Customer-focused service</li>
+    </ul>
+    <a href="#contact" class="btn">Enquire Now</a>
+  </div>
+</section>
+
+<section class="section products" id="products">
+  <div class="section-heading">
+    <span class="tag">OUR PRODUCTS</span>
+    <h2>Explore Our Fresh Fruits</h2>
+    <p>Discover our fruit selection.</p>
+  </div>
+
+  <input type="search" id="searchInput" class="search"
+    placeholder="Search fruits...">
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="section-heading">
+    <span class="tag">OUR GALLERY</span>
+    <h2>Freshness in Every Frame</h2>
+  </div>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=700" alt="Fresh apples">
+    <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=700" alt="Fresh oranges">
+    <img src="https://images.unsplash.com/photo-1519996529931-28324d83c5e7?w=700" alt="Fresh berries">
+    <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=700" alt="Fresh mangoes">
+  </div>
+</section>
+
+<section class="section services">
+  <div class="section-heading">
+    <span class="tag">OUR SERVICES</span>
+    <h2>What We Offer</h2>
+  </div>
+  <div class="service-grid">
+    <article class="service-card">
+      <div>🍎</div>
+      <h3>Fruit Export</h3>
+      <p>Enquiries and supply for international markets.</p>
+    </article>
+    <article class="service-card">
+      <div>📦</div>
+      <h3>Bulk Orders</h3>
+      <p>Wholesale supply enquiries for businesses.</p>
+    </article>
+    <article class="service-card">
+      <div>🚚</div>
+      <h3>Order Support</h3>
+      <p>Customer support for product and delivery enquiries.</p>
+    </article>
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="section-heading">
+    <span class="tag">GET IN TOUCH</span>
+    <h2>Let's Do Business Together</h2>
+    <p>Send us your product or export enquiry.</p>
+  </div>
+
+  <form id="contactForm" class="contact-form">
+    <input type="text" id="customerName" placeholder="Your Name" required>
+    <input type="email" id="customerEmail" placeholder="Your Email" required>
+    <input type="text" id="customerSubject" placeholder="Subject" required>
+    <textarea id="customerMessage" placeholder="Your Message" required></textarea>
+    <button class="btn" type="submit">Send Enquiry</button>
+    <p id="formStatus" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <a href="#home" class="logo">🍃 Fresh<span>Fruits</span></a>
+  <p>Premium Fresh Fruit Export Business</p>
+  <p>WhatsApp: +91 9390944513</p>
+  <p>© <span id="year"></span> Fresh Fruits. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919390944513?text=Hello%20Fresh%20Fruits%2C%20I%20am%20interested%20in%20your%20products."
+ target="_blank" aria-label="Chat on WhatsApp">☏</a>
+
+<!-- Admin dashboard -->
+<div class="modal" id="adminModal">
+  <div class="admin-panel">
+    <button class="close-btn" id="adminClose" aria-label="Close">✕</button>
+    <h2>🍃 Admin Dashboard</h2>
+    <div id="loginArea">
+      <p>Demo admin login</p>
+      <input type="text" id="adminUser" placeholder="Username">
+      <input type="password" id="adminPass" placeholder="Password">
+      <button class="btn" id="loginBtn">Login</button>
+      <small>Demo: admin / fresh123</small>
+      <p id="loginStatus"></p>
+    </div>
+
+    <div id="dashboard" hidden>
+      <div class="dashboard-stats">
+        <div><strong id="totalProducts">0</strong><span>Products</span></div>
+        <div><strong id="totalEnquiries">0</strong><span>Enquiries</span></div>
+      </div>
+      <h3>Add New Fruit</h3>
+      <input id="newFruit" placeholder="Fruit name">
+      <input id="newPrice" placeholder="Price (e.g. ₹120/kg)">
+      <input id="newImage" placeholder="Image URL (optional)">
+      <button class="btn" id="addFruitBtn">Add Product</button>
+      <h3>Manage Products</h3>
+      <div id="adminProducts"></div>
+      <h3>Customer Enquiries</h3>
+      <div id="adminEnquiries"></div>
+      <button class="btn logout-btn" id="logoutBtn">Logout</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
