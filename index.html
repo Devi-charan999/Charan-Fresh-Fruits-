@@ -1,189 +1,446 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Fresh Fruits - Premium quality fresh fruits for wholesale and export.">
-  <title>Fresh Fruits | Premium Fruit Exporters</title>
+  <meta name="description" content="Charan Fresh Fruits - Premium quality fresh fruits, carefully selected and packed for wholesale, domestic, and international export markets.">
+  <title>Charan Fresh Fruits | Premium Fruit Exporters</title>
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="header">
-  <a href="#home" class="logo">🍃 Fresh<span>Fruits</span></a>
+<header class="header" id="siteHeader">
+  <a href="#home" class="logo" aria-label="Charan Fresh Fruits Home">
+    <span class="logo-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M26.5 5.5C17.5 5.5 9.5 11.5 8 20.5C7.6 22.8 8.3 25.1 9.8 26.8C18.8 25.3 25.5 17.8 26.5 5.5Z" fill="currentColor"/>
+        <path d="M8.5 26.5C11.5 21 16 15.5 22.5 11" stroke="#f5a623" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <span class="logo-text">Charan <span>Fresh Fruits</span></span>
+  </a>
 
-  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
-
-  <nav id="nav">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#products">Products</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#contact">Contact</a>
-    <button class="admin-nav" id="adminOpen">Admin</button>
+  <nav id="nav" aria-label="Primary navigation">
+    <a href="#home" class="nav-link active">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#products" class="nav-link">Products</a>
+    <a href="#gallery" class="nav-link">Gallery</a>
+    <a href="#services" class="nav-link">Services</a>
+    <a href="#contact" class="nav-link">Contact</a>
+    <a href="https://wa.me/919390944513?text=Hello%20Charan%20Fresh%20Fruits%2C%20I%20would%20like%20to%20enquire%20about%20bulk%20fruit%20orders."
+       class="nav-cta" target="_blank" rel="noopener">
+      Order / Enquire
+    </a>
   </nav>
+
+  <div class="header-actions">
+    <button type="button" class="basket-trigger" id="basketTrigger" aria-label="Open enquiry basket" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+      <span id="basketCount">0</span>
+    </button>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
 
 <main>
-<section class="hero" id="home">
-  <div class="hero-content">
-    <span class="tag">🌱 FRESHNESS YOU CAN TRUST</span>
-    <h1>Nature's Best<br><span>Fresh Fruits</span></h1>
-    <p>
-      Premium quality fruits, carefully selected and packed
-      for domestic and international markets.
-    </p>
-    <div class="hero-buttons">
-      <a href="#products" class="btn">Explore Fruits</a>
-      <a href="https://wa.me/919390944513" class="btn btn-light" target="_blank">Contact Us</a>
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          FRESHNESS YOU CAN TRUST
+        </div>
+        <h1>
+          Nature's Best<br>
+          <span>Fresh Fruits</span>
+        </h1>
+        <p class="hero-desc">
+          Premium quality fruits, carefully selected, hygienically graded, and packed
+          for domestic wholesale and international export markets.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary">
+            Explore Fruits
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/919390944513?text=Hello%20Charan%20Fresh%20Fruits%2C%20I%20am%20interested%20in%20your%20fresh%20fruits."
+             class="btn btn-outline" target="_blank" rel="noopener">
+            Contact Us
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>100%</strong>
+            <small>Fresh Selection</small>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <strong>Grade A+</strong>
+            <small>Quality Focused Supply</small>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <strong>Export</strong>
+            <small>Ready Packaging</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=1000" alt="Assorted fresh tropical and citrus fruits">
+          <div class="floating-badge badge-top">
+            <span class="badge-icon">🌿</span>
+            <div>
+              <strong>Hand-Picked Daily</strong>
+              <small>Farm-to-Crate Freshness</small>
+            </div>
+          </div>
+          <div class="floating-badge badge-bottom">
+            <span class="badge-icon">📦</span>
+            <div>
+              <strong>Wholesale &amp; Export</strong>
+              <small>Custom Bulk Orders</small>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="hero-stats">
-      <div><strong>100%</strong><small>Fresh Selection</small></div>
-      <div><strong>Quality</strong><small>Focused Supply</small></div>
-      <div><strong>Export</strong><small>Ready Service</small></div>
+  </section>
+
+  <!-- HIGHLIGHTS BAR -->
+  <section class="highlights-strip" aria-label="Key quality highlights">
+    <div class="highlights-grid">
+      <div class="highlight-item">
+        <span class="highlight-icon" aria-hidden="true">🌱</span>
+        <div>
+          <strong>Orchard Direct</strong>
+          <small>Sourced from trusted growers</small>
+        </div>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon" aria-hidden="true">❄️</span>
+        <div>
+          <strong>Peak Ripeness</strong>
+          <small>Sorted for shelf-life &amp; taste</small>
+        </div>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon" aria-hidden="true">🛡️</span>
+        <div>
+          <strong>Export Grading</strong>
+          <small>Careful protective packaging</small>
+        </div>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon" aria-hidden="true">⚡</span>
+        <div>
+          <strong>Fast Dispatch</strong>
+          <small>Responsive WhatsApp support</small>
+        </div>
+      </div>
     </div>
-  </div>
-  <div class="hero-image">
-    <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=900" alt="Assorted fresh fruits">
-  </div>
-</section>
+  </section>
 
-<section class="section about" id="about">
-  <div class="section-image">
-    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900" alt="Fresh produce market">
-  </div>
-  <div>
-    <span class="tag">ABOUT OUR BUSINESS</span>
-    <h2>Bringing Nature's Freshness to the World</h2>
-    <p>
-      Fresh Fruits is a fruit export business focused on supplying
-      carefully selected fruits to customers and business partners.
-      We value freshness, quality, careful handling and reliable service.
-    </p>
-    <ul class="check-list">
-      <li>✓ Carefully selected fruits</li>
-      <li>✓ Quality-focused packaging</li>
-      <li>✓ Wholesale and export enquiries</li>
-      <li>✓ Customer-focused service</li>
-    </ul>
-    <a href="#contact" class="btn">Enquire Now</a>
-  </div>
-</section>
+  <!-- ABOUT SECTION -->
+  <section class="section about" id="about">
+    <div class="about-grid">
+      <div class="section-image">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900" alt="Fresh produce market display">
+        <div class="about-experience-card">
+          <strong>100%</strong>
+          <span>Quality Checked Harvests</span>
+        </div>
+      </div>
 
-<section class="section products" id="products">
-  <div class="section-heading">
-    <span class="tag">OUR PRODUCTS</span>
-    <h2>Explore Our Fresh Fruits</h2>
-    <p>Discover our fruit selection.</p>
-  </div>
+      <div class="about-content">
+        <span class="tag">ABOUT OUR BUSINESS</span>
+        <h2>Bringing Nature's Freshness to the World</h2>
+        <p>
+          Charan Fresh Fruits is a dedicated fruit supply and export business focused on delivering
+          carefully selected fruits to retail partners, wholesalers, and international buyers.
+          We prioritize peak freshness, uniform grading, careful handling, and dependable service.
+        </p>
 
-  <input type="search" id="searchInput" class="search"
-    placeholder="Search fruits...">
+        <ul class="check-list">
+          <li>
+            <span class="check-icon" aria-hidden="true">✓</span>
+            Carefully selected, farm-fresh seasonal &amp; year-round fruits
+          </li>
+          <li>
+            <span class="check-icon" aria-hidden="true">✓</span>
+            Quality-focused protective &amp; export-grade packaging
+          </li>
+          <li>
+            <span class="check-icon" aria-hidden="true">✓</span>
+            Flexible wholesale, retail &amp; international export enquiries
+          </li>
+          <li>
+            <span class="check-icon" aria-hidden="true">✓</span>
+            Dedicated, customer-focused order &amp; logistics support
+          </li>
+        </ul>
 
-  <div class="product-grid" id="productGrid"></div>
-</section>
+        <a href="#contact" class="btn btn-primary">Enquire Now</a>
+      </div>
+    </div>
+  </section>
 
-<section class="section gallery" id="gallery">
-  <div class="section-heading">
-    <span class="tag">OUR GALLERY</span>
-    <h2>Freshness in Every Frame</h2>
-  </div>
-  <div class="gallery-grid">
-    <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=700" alt="Fresh apples">
-    <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=700" alt="Fresh oranges">
-    <img src="https://images.unsplash.com/photo-1519996529931-28324d83c5e7?w=700" alt="Fresh berries">
-    <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=700" alt="Fresh mangoes">
-  </div>
-</section>
+  <!-- PRODUCTS SECTION -->
+  <section class="section products" id="products">
+    <div class="section-heading">
+      <span class="tag">OUR PRODUCTS</span>
+      <h2>Explore Our Fresh Fruits</h2>
+      <p>Browse our export-grade selection and enquire directly or build a multi-item basket.</p>
+    </div>
 
-<section class="section services">
-  <div class="section-heading">
-    <span class="tag">OUR SERVICES</span>
-    <h2>What We Offer</h2>
-  </div>
-  <div class="service-grid">
-    <article class="service-card">
-      <div>🍎</div>
-      <h3>Fruit Export</h3>
-      <p>Enquiries and supply for international markets.</p>
-    </article>
-    <article class="service-card">
-      <div>📦</div>
-      <h3>Bulk Orders</h3>
-      <p>Wholesale supply enquiries for businesses.</p>
-    </article>
-    <article class="service-card">
-      <div>🚚</div>
-      <h3>Order Support</h3>
-      <p>Customer support for product and delivery enquiries.</p>
-    </article>
-  </div>
-</section>
+    <div class="product-controls">
+      <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Filter fruits by category">
+        <button type="button" class="filter-pill active" data-category="all" role="tab" aria-selected="true">All Fruits</button>
+        <button type="button" class="filter-pill" data-category="tropical" role="tab" aria-selected="false">Tropical</button>
+        <button type="button" class="filter-pill" data-category="citrus-berries" role="tab" aria-selected="false">Citrus &amp; Berries</button>
+        <button type="button" class="filter-pill" data-category="everyday" role="tab" aria-selected="false">Orchard Staples</button>
+      </div>
 
-<section class="contact section" id="contact">
-  <div class="section-heading">
-    <span class="tag">GET IN TOUCH</span>
-    <h2>Let's Do Business Together</h2>
-    <p>Send us your product or export enquiry.</p>
-  </div>
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11zM2 9a7 7 0 1112.452 4.391l3.328 3.329a.75.75 0 11-1.06 1.06l-3.329-3.328A7 7 0 012 9z" clip-rule="evenodd"/>
+        </svg>
+        <input type="search" id="searchInput" class="search" placeholder="Search fruits (e.g. Mango, Apple, Avocado)...">
+      </div>
+    </div>
 
-  <form id="contactForm" class="contact-form">
-    <input type="text" id="customerName" placeholder="Your Name" required>
-    <input type="email" id="customerEmail" placeholder="Your Email" required>
-    <input type="text" id="customerSubject" placeholder="Subject" required>
-    <textarea id="customerMessage" placeholder="Your Message" required></textarea>
-    <button class="btn" type="submit">Send Enquiry</button>
-    <p id="formStatus" role="status"></p>
-  </form>
-</section>
+    <p class="results-meta" id="resultsMeta" aria-live="polite"></p>
+
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section class="section gallery" id="gallery">
+    <div class="section-heading">
+      <span class="tag">OUR GALLERY</span>
+      <h2>Freshness in Every Frame</h2>
+      <p>Click any photo to inspect the harvest quality up close.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=800" alt="Crisp red fresh apples">
+        <figcaption>Crisp Orchard Apples</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=800" alt="Juicy Valencia oranges">
+        <figcaption>Sun-Ripened Oranges</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=800" alt="Golden fresh mangoes">
+        <figcaption>Golden Export Mangoes</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=800" alt="Fresh seedless grapes">
+        <figcaption>Sweet Vineyard Grapes</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="section services" id="services">
+    <div class="section-heading">
+      <span class="tag">OUR SERVICES</span>
+      <h2>What We Offer</h2>
+      <p>Tailored fresh produce solutions for domestic retailers and global importers.</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card">
+        <div class="service-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <h3>Fruit Export</h3>
+        <p>Export-grade sorting, quality documentation, and reliable supply for international markets.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+            <line x1="12" y1="22.08" x2="12" y2="12"/>
+          </svg>
+        </div>
+        <h3>Bulk &amp; Wholesale</h3>
+        <p>Consistent volume supply and competitive pricing for supermarkets, hotels, and distributors.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="1" y="3" width="15" height="13" rx="2"/>
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+            <circle cx="5.5" cy="18.5" r="2.5"/>
+            <circle cx="18.5" cy="18.5" r="2.5"/>
+          </svg>
+        </div>
+        <h3>Order &amp; Logistics Support</h3>
+        <p>Dedicated assistance from enquiry to dispatch so your produce arrives fresh and on schedule.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact section" id="contact">
+    <div class="section-heading">
+      <span class="tag">GET IN TOUCH</span>
+      <h2>Let's Do Business Together</h2>
+      <p>Send us your product, wholesale, or export enquiry and we'll respond promptly.</p>
+    </div>
+
+    <div class="contact-layout">
+      <aside class="contact-info-card">
+        <span class="tag tag-light">DIRECT SUPPORT</span>
+        <h3>Connect With Charan Fresh Fruits</h3>
+        <p>Need today's wholesale rates, export quotes, or custom crate quantities? Reach us directly on WhatsApp or send an enquiry form.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail-row">
+            <span class="detail-badge" aria-hidden="true">📞</span>
+            <div>
+              <small>WhatsApp &amp; Phone</small>
+              <strong>+91 93909 44513</strong>
+            </div>
+          </div>
+          <div class="contact-detail-row">
+            <span class="detail-badge" aria-hidden="true">🌍</span>
+            <div>
+              <small>Supply Scope</small>
+              <strong>Domestic Wholesale &amp; Export</strong>
+            </div>
+          </div>
+          <div class="contact-detail-row">
+            <span class="detail-badge" aria-hidden="true">⏱️</span>
+            <div>
+              <small>Response Time</small>
+              <strong>Fast Same-Day Replies</strong>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/919390944513?text=Hello%20Charan%20Fresh%20Fruits%2C%20I%20would%20like%20to%20request%20a%20quote."
+           class="btn btn-amber" target="_blank" rel="noopener">
+          Chat on WhatsApp Now
+        </a>
+      </aside>
+
+      <form id="contactForm" class="contact-form">
+        <div class="form-row">
+          <div class="field-group">
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName" placeholder="e.g. Rajesh Kumar" required>
+          </div>
+          <div class="field-group">
+            <label for="customerEmail">Your Email</label>
+            <input type="email" id="customerEmail" placeholder="name@company.com" required>
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="customerSubject">Subject</label>
+          <input type="text" id="customerSubject" placeholder="Wholesale / Export / Product Enquiry" required>
+        </div>
+        <div class="field-group">
+          <label for="customerMessage">Your Message</label>
+          <textarea id="customerMessage" placeholder="Tell us the fruits, quantities, and destination you need..." required></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Enquiry</button>
+        <p id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <a href="#home" class="logo">🍃 Fresh<span>Fruits</span></a>
-  <p>Premium Fresh Fruit Export Business</p>
-  <p>WhatsApp: +91 9390944513</p>
-  <p>© <span id="year"></span> Fresh Fruits. All Rights Reserved.</p>
-</footer>
-
-<a class="whatsapp" href="https://wa.me/919390944513?text=Hello%20Fresh%20Fruits%2C%20I%20am%20interested%20in%20your%20products."
- target="_blank" aria-label="Chat on WhatsApp">☏</a>
-
-<!-- Admin dashboard -->
-<div class="modal" id="adminModal">
-  <div class="admin-panel">
-    <button class="close-btn" id="adminClose" aria-label="Close">✕</button>
-    <h2>🍃 Admin Dashboard</h2>
-    <div id="loginArea">
-      <p>Demo admin login</p>
-      <input type="text" id="adminUser" placeholder="Username">
-      <input type="password" id="adminPass" placeholder="Password">
-      <button class="btn" id="loginBtn">Login</button>
-      <small>Demo: admin / fresh123</small>
-      <p id="loginStatus"></p>
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M26.5 5.5C17.5 5.5 9.5 11.5 8 20.5C7.6 22.8 8.3 25.1 9.8 26.8C18.8 25.3 25.5 17.8 26.5 5.5Z" fill="currentColor"/>
+            <path d="M8.5 26.5C11.5 21 16 15.5 22.5 11" stroke="#f5a623" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">Charan <span>Fresh Fruits</span></span>
+      </a>
+      <p>Premium fresh fruit supply and export business delivering carefully graded harvests worldwide.</p>
     </div>
 
-    <div id="dashboard" hidden>
-      <div class="dashboard-stats">
-        <div><strong id="totalProducts">0</strong><span>Products</span></div>
-        <div><strong id="totalEnquiries">0</strong><span>Enquiries</span></div>
-      </div>
-      <h3>Add New Fruit</h3>
-      <input id="newFruit" placeholder="Fruit name">
-      <input id="newPrice" placeholder="Price (e.g. ₹120/kg)">
-      <input id="newImage" placeholder="Image URL (optional)">
-      <button class="btn" id="addFruitBtn">Add Product</button>
-      <h3>Manage Products</h3>
-      <div id="adminProducts"></div>
-      <h3>Customer Enquiries</h3>
-      <div id="adminEnquiries"></div>
-      <button class="btn logout-btn" id="logoutBtn">Logout</button>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Get in Touch</h4>
+      <p>WhatsApp: <a href="https://wa.me/919390944513" target="_blank" rel="noopener">+91 9390944513</a></p>
+      <p>Wholesale &amp; Export Enquiries Open</p>
     </div>
   </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Charan Fresh Fruits. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- ENQUIRY BASKET DRAWER -->
+<div class="basket-drawer" id="basketDrawer" aria-hidden="true">
+  <div class="basket-backdrop" id="basketBackdrop"></div>
+  <aside class="basket-panel" role="dialog" aria-label="Selected fruits enquiry list">
+    <div class="basket-header">
+      <div>
+        <span class="tag">QUICK QUOTE</span>
+        <h3>Your Fruit Enquiry List</h3>
+      </div>
+      <button type="button" class="icon-close" id="closeBasket" aria-label="Close enquiry list">✕</button>
+    </div>
+    <div class="basket-items" id="basketItems"></div>
+    <div class="basket-footer">
+      <button type="button" class="btn btn-primary btn-full" id="sendBasketWhatsApp">Send List on WhatsApp</button>
+      <button type="button" class="btn-text" id="clearBasket">Clear List</button>
+    </div>
+  </aside>
 </div>
+
+<!-- GALLERY LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+  <figure class="lightbox-figure">
+    <img id="lightboxImg" src="" alt="">
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/919390944513?text=Hello%20Charan%20Fresh%20Fruits%2C%20I%20am%20interested%20in%20your%20products."
+   target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.49h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.42zm-8.46 18.35h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.9 7.01c0 5.47-4.45 9.92-9.95 9.92zm5.44-7.43c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.21 5.08 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+  </svg>
+</a>
 
 <script src="script.js"></script>
 </body>
